@@ -35,7 +35,7 @@ public final class Sfx {
         if (ev == null) return;
         float v = vol * Config.I.sfxVolume / 100f;
         if (v <= 0.001f) return;
-        MinecraftClient.getInstance().getSoundManager().play(PositionedSoundInstance.master(ev, pitch, v));
+        MinecraftClient.getInstance().getSoundManager().play(PositionedSoundInstance.master(ev, pitch));
     }
 
     public static void later(int ms, Object sound, float vol, float pitch) {
